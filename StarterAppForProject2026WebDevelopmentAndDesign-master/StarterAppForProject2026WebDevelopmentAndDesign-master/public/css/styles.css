@@ -2,11 +2,19 @@ html,
 body {
     width: 100%;
     padding: 0px;
+      font-family: 'Dosis', sans-serif;
+      background-color: #ffffff;
 }
 
 nav ul {
+    display: flex;
+    justify-content: flex-end;
     list-style: none;
-    padding-left: 0;
+    text-decoration: none;
+    text-align: right;
+    background: #eefff1;
+    font-size: 20px;
+    margin:0px;
 }
 
 nav li {
@@ -17,34 +25,110 @@ nav li {
 .active {
     color: white;
     background-color: green;
-    padding: 0.5em;
+    padding: 20px;
+}
+
+nav ul li a {
+    display: inline-block;
+    padding: 20px;
+    color: #0b570f;
+    text-decoration: none;
 }
 
 nav ul li a:hover {
     color: white;
-    background-color: rgb(100, 0, 27);
+    background-color: rgb(76, 139, 74);
+    padding:20px;
 }
 
 p {
-    color: blue;
+    color: rgb(11, 87, 15);
+    text-decoration: none;
+
 }
 
 body {
     margin: 0;
 }
+nav li.logo {
+    margin-right: auto;
+}
 
-header {
+nav li.logo a {
+    display: block;
+    padding: 0;
+}
+
+
+nav li.logo img {
+    display: block;
+    height: 61px;
+    width: auto;
+}
+
+#homebanner {
     width: 100%;
-    min-height: 300px;
-    background-image: url("/images/placeholder_banner.jpg");
+    aspect-ratio: 16 / 5;
+    background-image: url("/images/banner.jpg");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
+}
+.card {
+  margin: 1rem;
+  box-shadow: 2px 4px 25px rgba(0, 0, 0, .1);
+  border-radius: 12px;
+  overflow: hidden;
+  transition: all .2s linear;
+  display: inline-block;
+  padding: 1rem;
 }
 
+.card h2{
+    margin: 0 0 0.5rem;
+    color: rgb(0, 0, 0);
+}
+.card:hover {
+  box-shadow: 2px 8px 45px rgba(0, 0, 0, .15);
+  transform: translate3D(0, -2px, 0);
+}
+
+#card-lavender {
+    background: #6a60d1;
+    background: linear-gradient(0deg, rgba(106, 96, 209, 1) 0%, rgba(110, 52, 145, 1) 100%);
+    padding: 1rem;
+    
+}
+
+
+#card-lily{
+    background: #ffe6e8;
+    background: linear-gradient(360deg, rgba(255, 230, 232, 1) 0%, rgba(212, 142, 159, 1) 100%);
+    padding: 1rem;
+}
+.card img {
+    display: block;
+    width: 300px;
+    height: 300px;
+    border-radius: 8px;
+}
+
+#card-lilac {
+    background: #6a60d1;
+    background: linear-gradient(0deg, rgb(182, 84, 140) 0%, rgb(117, 40, 89) 100%);
+    padding: 1rem;
+}
+
+#card-rose{
+    background: #ffe6e8;
+    background: linear-gradient(360deg, rgb(176, 83, 91) 0%, rgb(93, 25, 42) 100%);
+    padding: 1rem;
+}
+
+#card-sunflower{
+    background: #fcfc9d;
+    background: linear-gradient(360deg, rgba(252, 252, 157, 1) 0%, rgba(230, 214, 126, 1) 100%);
+    padding: 1rem;
+}
 
 
