@@ -1,39 +1,39 @@
 [
   {
     "id": "1",
-    "name": "Morning Blend Coffee",
-    "category": "Coffee",
-    "description": "Smooth medium roast with notes of chocolate and caramel. 250g whole beans.",
-    "price": 33.33,
-    "image": "images/product-1.svg",
-    "alt": "Placeholder image for Morning Blend Coffee"
+    "name": "English Lavender",
+    "category": "Lavender",
+    "description": "Commonly grown as an ornamental plant.It does not grow well in continuously damp soil and may benefit from increased drainage",
+    "price": 4.50,
+    "image": "images/english-lavender.jpg",
+    "alt": "Type of Lavender called English Lavender"
   },
   {
     "id": "2",
-    "name": "Dark Roast Espresso",
-    "category": "Coffee",
-    "description": "Bold and rich, roasted for espresso machines and moka pots. 250g whole beans.",
-    "price": 13.95,
-    "image": "images/product-2.svg",
-    "alt": "Placeholder image for Dark Roast Espresso"
+    "name": "French Lavender",
+    "category": "Lavender",
+    "description": "This species is more tender than common lavender. being less frost-resistant, but harsher and more resinous in its oils. Like other lavenders, it is associated with hot, dry, sunny conditions in alkaline soils.",
+    "price": 4.50,
+    "image": "images/french-lavender.jpg",
+    "alt": "Type of Lavender called French Lavender"
   },
   {
     "id": "3",
-    "name": "Decaf Colombian",
-    "category": "Coffee",
-    "description": "All the flavour, none of the caffeine. Swiss water processed. 250g ground.",
-    "price": 11.0,
-    "image": "images/product-3.svg",
-    "alt": "Placeholder image for Decaf Colombian"
+    "name": "Crimson Glory",
+    "category": "Rose",
+    "description": "Large, deep crimson blooms, eventually with purple tints. One of the most satisfactory of its colour; massed with bloom in early summer, with occasional blooms later. Richly fragrant. ",
+    "price": 19.50,
+    "image": "images/Crimson-Glory-Rose.jpg",
+    "alt": "A photo of a Crimson Glory with morning dew on it's petals."
   },
   {
     "id": "4",
-    "name": "Ethiopian Single Origin",
-    "category": "Coffee",
-    "description": "Light roast with bright citrus and floral notes. 250g whole beans.",
-    "price": 15.5,
-    "image": "images/product-4.svg",
-    "alt": "Placeholder image for Ethiopian Single Origin"
+    "name": "Damask Rose",
+    "category": "Rose",
+    "description": "The flowers are renowned for their fine fragrance and are commercially harvested for rose oil used in perfumery and to make rose water and 'rose concrete'. The flower petals are also edible. ",
+    "price": 9.50,
+    "image": "images/Damask-Rose.jpg",
+    "alt": "A blooming picture of a Damask Rose in the outdoors."
   },
   {
     "id": "5",

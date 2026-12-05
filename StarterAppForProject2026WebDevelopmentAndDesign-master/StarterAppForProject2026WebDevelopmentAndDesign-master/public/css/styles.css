@@ -73,6 +73,8 @@ nav li.logo img {
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
+    box-shadow: 2px 4px 25px rgba(126, 185, 127, 0.559);
+
 }
 .card {
   margin: 1rem;
@@ -132,3 +134,7 @@ nav li.logo img {
 }
 
 
+nav ul li.logo a:hover {
+    padding: 0;
+    background-color: transparent;
+}
