@@ -37,57 +37,57 @@
   },
   {
     "id": "5",
-    "name": "Ceramic Pour-Over",
-    "category": "Brewing",
+    "name": "Common Sunflower",
+    "category": "Sunflower",
     "description": "Hand-glazed dripper that brews one perfect cup at a time.",
-    "price": 24.0,
-    "image": "images/product-5.svg",
-    "alt": "Placeholder image for Ceramic Pour-Over"
+    "price": 5.50,
+    "image": "images/Common-Sunflower.jpg",
+    "alt": "A bunch of Common Sunflowers in the Sunlight"
   },
   {
     "id": "6",
-    "name": "Glass Cafetière",
-    "category": "Brewing",
-    "description": "Classic 8-cup French press with a stainless steel filter.",
-    "price": 29.99,
-    "image": "images/product-6.svg",
-    "alt": "Placeholder image for Glass Cafetière"
+    "name": "Willow-Leaved Sunflower",
+    "category": "Sunflower",
+    "description": "Low maintenance, this is an excellent choice for beds and borders when dazzling flowers are welcomed in any colour scheme.",
+    "price": 6.50,
+    "image": "images/Willow-Leaved-Sunflower.jpg",
+    "alt": "Vibrant Willow-Leaved Sunflowers on display"
   },
   {
     "id": "7",
-    "name": "Hand Coffee Grinder",
-    "category": "Brewing",
-    "description": "Adjustable ceramic burrs for anything from espresso to cold brew.",
-    "price": 39.0,
-    "image": "images/product-7.svg",
-    "alt": "Placeholder image for Hand Coffee Grinder"
+    "name": "Sensation Lilac",
+    "category": "Lilac",
+    "description": "The name says it all - a truly sensational lilac. Its bi-colour blooms (meaning of two colours) have a deep purple tone and are edged in a delicate white border, as though each one has been handpainted. Growing up to four metres high, this variety bursts into bloom from May.",
+    "price": 6.30,
+    "image": "images/Sensation-Lilac.jpg",
+    "alt": "Sensation Lilacs in the foreground with more in the background blurred"
   },
   {
     "id": "8",
-    "name": "Gooseneck Kettle",
-    "category": "Brewing",
-    "description": "1 litre stovetop kettle with a slim spout for precise pouring.",
-    "price": 34.5,
-    "image": "images/product-8.svg",
+    "name": "Superba Lilac",
+    "category": "Lilac",
+    "description": "A Littleleaf Lilac that produces (unsurprisingly) small green leaves and impressive trusses of rosy-pink flowers. The 'Superba' does well in most conditions – pop it in a pot, plant it in a border or train it as a decorative hedge.",
+    "price": 6.30,
+    "image": "images/Superba-Lilac.jpg",
     "alt": "Placeholder image for Gooseneck Kettle"
   },
   {
     "id": "9",
-    "name": "Travel Mug",
-    "category": "Accessories",
-    "description": "Double-walled, leak-proof and keeps coffee hot for 6 hours.",
-    "price": 18.5,
-    "image": "images/product-9.svg",
-    "alt": "Placeholder image for Travel Mug"
+    "name": "Tiger Lily",
+    "category": "Lily",
+    "description": "Tiger lilies are sturdy lilies that grow easily, suitable for perennial plantings in public green spaces. ",
+    "price": 12.50,
+    "image": "images/Tiger-Lily.jpg",
+    "alt": "Tiger Lily's that are the colour of the sunset"
   },
 
   {
     "id": "10",
-    "name": "Coffee Machine",
-    "category": "Brewing",
-    "description": "Compact coffee machine for coffee pods.",
-    "price": 159.99,
-    "image": "images/product-10.svg",
-    "alt": "Placeholder image for Coffee Machine"
+    "name": "Easter Lily",
+    "category": "Lily",
+    "description": "It bears a number of trumpet-shaped, white, fragrant, and outward-facing flowers. This species, along with most other true lilies, are highly toxic to cats.",
+    "price": 13.00,
+    "image": "images/Easter-Lily.jpg",
+    "alt": "Lovely White Easter Lily's on display"
   }
 ]
