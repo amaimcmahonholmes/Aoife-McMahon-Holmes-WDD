@@ -132,6 +132,31 @@ nav li.logo img {
     background: linear-gradient(360deg, rgba(252, 252, 157, 1) 0%, rgba(230, 214, 126, 1) 100%);
     padding: 1rem;
 }
+#card-tulip{
+    background: #e6ad7e;
+    background: linear-gradient(360deg,rgba(230, 173, 126, 1) 0%, rgba(255, 201, 218, 1) 95%);
+    padding: 1rem;
+}
+#card-peony{
+    background: #FFFDDE;
+    background: linear-gradient(360deg, rgba(255, 253, 222, 1) 1%, rgba(214, 135, 135, 1) 100%);
+    padding: 1rem;
+}
+#card-iris{
+    background: #8d82ba;
+    background: linear-gradient(360deg,rgba(141, 130, 186, 1) 1%, rgba(106, 86, 130, 1) 100%);
+    padding: 1rem;
+}
+#card-dahlia{
+    background: #ebd0b5;
+    background: linear-gradient(360deg, rgba(235, 208, 181, 1) 1%, rgba(176, 76, 136, 1) 100%);
+    padding: 1rem;
+}
+#card-carnations{
+    background: #f7cddb;
+    background: linear-gradient(360deg, rgba(247, 205, 219, 1) 1%, rgba(222, 160, 242, 1) 100%);
+    padding: 1rem;
+}
 
 
 nav ul li.logo a:hover {
