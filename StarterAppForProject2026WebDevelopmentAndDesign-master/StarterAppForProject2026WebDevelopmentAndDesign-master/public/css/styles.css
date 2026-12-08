@@ -138,3 +138,32 @@ nav ul li.logo a:hover {
     padding: 0;
     background-color: transparent;
 }
+
+.product-class{
+    display: inline-block;
+}
+
+#cart-container{
+    background-color: rgba(188, 211, 188, 0.466);
+    border-radius: 20px;
+    margin-left: 10px;
+    width: 90%;
+    display:inline-flex;
+}
+#cart-items{
+    background-color: rgb(244, 250, 244);
+    margin-left: 10px;
+    border-radius:20px;
+    margin-top: 10px;
+    margin-bottom:10px;
+    width:50%;
+}
+.cart-item-details{
+    display: inline-block;
+    background-color: red;
+}
+.cart-item img {
+  width: 250px;
+  height: 250px;
+  border-radius: 10px;
+}

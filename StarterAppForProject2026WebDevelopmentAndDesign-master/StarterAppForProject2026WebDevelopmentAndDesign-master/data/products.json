@@ -89,5 +89,95 @@
     "price": 13.00,
     "image": "images/Easter-Lily.jpg",
     "alt": "Lovely White Easter Lily's on display"
+  },
+  {
+    "id": "11",
+    "name": "Fringed Tulip",
+    "category": "Tulip",
+    "description": "It bears a number of trumpet-shaped, white, fragrant, and outward-facing flowers. This species, along with most other true lilies, are highly toxic to cats.",
+    "price": 13.00,
+    "image": "images/Fringed-Tulip.jpg",
+    "alt": "Lovely White Easter Lily's on display"
+  },
+  {
+    "id": "12",
+    "name": "Single Early Tulip",
+    "category": "Tulip",
+    "description": "It bears a number of trumpet-shaped, white, fragrant, and outward-facing flowers. This species, along with most other true lilies, are highly toxic to cats.",
+    "price": 13.00,
+    "image": "images/Single-Early-Tulip.jpg",
+    "alt": "Lovely White Easter Lily's on display"
+  },
+    {
+    "id": "13",
+    "name": "Peony Chrysanthemum",
+    "category": "Peony",
+    "description": "It bears a number of trumpet-shaped, white, fragrant, and outward-facing flowers. This species, along with most other true lilies, are highly toxic to cats.",
+    "price": 13.00,
+    "image": "images/Peony-Chrysanthemum.jpg",
+    "alt": "Lovely White Easter Lily's on display"
+  },
+    {
+    "id": "14",
+    "name": "Raspberry Charm Peony",
+    "category": "Peony",
+    "description": "It bears a number of trumpet-shaped, white, fragrant, and outward-facing flowers. This species, along with most other true lilies, are highly toxic to cats.",
+    "price": 13.00,
+    "image": "images/Raspberry-Charm-Peony.jpg",
+    "alt": "Lovely White Easter Lily's on display"
+  },
+    {
+    "id": "15",
+    "name": "Grass Pink Orchid",
+    "category": "Orchid",
+    "description": "It bears a number of trumpet-shaped, white, fragrant, and outward-facing flowers. This species, along with most other true lilies, are highly toxic to cats.",
+    "price": 13.00,
+    "image": "images/Grass-Pink-Orchid.jpg",
+    "alt": "Lovely White Easter Lily's on display"
+  },
+    {
+    "id": "16",
+    "name": "Purple Fringed Orchid",
+    "category": "Orchid",
+    "description": "It bears a number of trumpet-shaped, white, fragrant, and outward-facing flowers. This species, along with most other true lilies, are highly toxic to cats.",
+    "price": 13.00,
+    "image": "images/Purple-Fringed-Orchid.jpg",
+    "alt": "Lovely White Easter Lily's on display"
+  },
+    {
+    "id": "17",
+    "name": "Orchette-Dahlia",
+    "category": "Dahlia",
+    "description": "It bears a number of trumpet-shaped, white, fragrant, and outward-facing flowers. This species, along with most other true lilies, are highly toxic to cats.",
+    "price": 13.00,
+    "image": "images/Orchette-Dahlia.jpg",
+    "alt": "Lovely White Easter Lily's on display"
+  },
+    {
+    "id": "16",
+    "name": "Collarette Dahlia",
+    "category": "Dahlia",
+    "description": "It bears a number of trumpet-shaped, white, fragrant, and outward-facing flowers. This species, along with most other true lilies, are highly toxic to cats.",
+    "price": 13.00,
+    "image": "images/Collarette-Dahlia.jpg",
+    "alt": "Lovely White Easter Lily's on display"
+  },
+  {
+    "id": "16",
+    "name": "Chabaud Carnation",
+    "category": "Carnation",
+    "description": "This ancient French variety is distinguished by its double flowers, of a delicate flesh pink, with an intensely spicy and typical fragrance.",
+    "price": 13.00,
+    "image": "images/Chabaud-Carnation.jpg",
+    "alt": "Bright and Vibrant coloured Chabaud Carnations"
+  },
+  {
+    "id": "16",
+    "name": "Lizzy Carnation",
+    "category": "Carnation",
+    "description": "Standard Carnation Lizzy offers warm orange blooms on 70 cm stems, providing a strong colour presence for professional floral design",
+    "price": 13.00,
+    "image": "images/Lizzy-Carnation.jpg",
+    "alt": "Light coloured Lizzy Carnations"
   }
 ]
