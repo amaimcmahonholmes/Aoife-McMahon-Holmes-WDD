@@ -5,7 +5,7 @@
     "category": "Lavender",
     "description": "Commonly grown as an ornamental plant.It does not grow well in continuously damp soil and may benefit from increased drainage",
     "price": 4.50,
-    "image": "images/english-lavender.jpg",
+    "image": "/images/english-lavender.avif",
     "alt": "Type of Lavender called English Lavender"
   },
   {
@@ -14,7 +14,7 @@
     "category": "Lavender",
     "description": "This species is more tender than common lavender. being less frost-resistant, but harsher and more resinous in its oils. Like other lavenders, it is associated with hot, dry, sunny conditions in alkaline soils.",
     "price": 4.50,
-    "image": "images/french-lavender.jpg",
+    "image": "/images/french-lavender.avif",
     "alt": "Type of Lavender called French Lavender"
   },
   {
@@ -23,7 +23,7 @@
     "category": "Rose",
     "description": "Large, deep crimson blooms, eventually with purple tints. One of the most satisfactory of its colour; massed with bloom in early summer, with occasional blooms later. Richly fragrant. ",
     "price": 19.50,
-    "image": "images/Crimson-Glory-Rose.jpg",
+    "image": "/images/Crimson-Glory-Rose.avif",
     "alt": "A photo of a Crimson Glory with morning dew on it's petals."
   },
   {
@@ -32,7 +32,7 @@
     "category": "Rose",
     "description": "The flowers are renowned for their fine fragrance and are commercially harvested for rose oil used in perfumery and to make rose water and 'rose concrete'. The flower petals are also edible. ",
     "price": 9.50,
-    "image": "images/Damask-Rose.jpg",
+    "image": "/images/Damask-Rose.avif",
     "alt": "A blooming picture of a Damask Rose in the outdoors."
   },
   {
@@ -41,7 +41,8 @@
     "category": "Sunflower",
     "description": "Hand-glazed dripper that brews one perfect cup at a time.",
     "price": 5.50,
-    "image": "images/Common-Sunflower.jpg",
+    "image": "images/Common-Sunflower.avif",
+    "href": "/product/5",
     "alt": "A bunch of Common Sunflowers in the Sunlight"
   },
   {
@@ -50,7 +51,7 @@
     "category": "Sunflower",
     "description": "Low maintenance, this is an excellent choice for beds and borders when dazzling flowers are welcomed in any colour scheme.",
     "price": 6.50,
-    "image": "images/Willow-Leaved-Sunflower.jpg",
+    "image": "/images/Willow-Leaved-Sunflower.avif",
     "alt": "Vibrant Willow-Leaved Sunflowers on display"
   },
   {
@@ -59,7 +60,7 @@
     "category": "Lilac",
     "description": "The name says it all - a truly sensational lilac. Its bi-colour blooms (meaning of two colours) have a deep purple tone and are edged in a delicate white border, as though each one has been handpainted. Growing up to four metres high, this variety bursts into bloom from May.",
     "price": 6.30,
-    "image": "images/Sensation-Lilac.jpg",
+    "image": "/images/Sensation-Lilac.avif",
     "alt": "Sensation Lilacs in the foreground with more in the background blurred"
   },
   {
@@ -68,7 +69,7 @@
     "category": "Lilac",
     "description": "A Littleleaf Lilac that produces (unsurprisingly) small green leaves and impressive trusses of rosy-pink flowers. The 'Superba' does well in most conditions – pop it in a pot, plant it in a border or train it as a decorative hedge.",
     "price": 6.30,
-    "image": "images/Superba-Lilac.jpg",
+    "image": "/images/Superba-Lilac.avif",
     "alt": "Placeholder image for Gooseneck Kettle"
   },
   {
@@ -77,7 +78,7 @@
     "category": "Lily",
     "description": "Tiger lilies are sturdy lilies that grow easily, suitable for perennial plantings in public green spaces. ",
     "price": 12.50,
-    "image": "images/Tiger-Lily.jpg",
+    "image": "/images/Tiger-Lily.avif",
     "alt": "Tiger Lily's that are the colour of the sunset"
   },
 
@@ -87,7 +88,7 @@
     "category": "Lily",
     "description": "It bears a number of trumpet-shaped, white, fragrant, and outward-facing flowers. This species, along with most other true lilies, are highly toxic to cats.",
     "price": 13.00,
-    "image": "images/Easter-Lily.jpg",
+    "image": "/images/Easter-Lily.avif",
     "alt": "Lovely White Easter Lily's on display"
   },
   {
@@ -96,7 +97,7 @@
     "category": "Tulip",
     "description": "It bears a number of trumpet-shaped, white, fragrant, and outward-facing flowers. This species, along with most other true lilies, are highly toxic to cats.",
     "price": 13.00,
-    "image": "images/Fringed-Tulip.jpg",
+    "image": "/images/Fringed-Tulip.avif",
     "alt": "Lovely White Easter Lily's on display"
   },
   {
@@ -105,7 +106,7 @@
     "category": "Tulip",
     "description": "It bears a number of trumpet-shaped, white, fragrant, and outward-facing flowers. This species, along with most other true lilies, are highly toxic to cats.",
     "price": 13.00,
-    "image": "images/Single-Early-Tulip.jpg",
+    "image": "/images/Single-Early-Tulip.avif",
     "alt": "Lovely White Easter Lily's on display"
   },
     {
@@ -114,7 +115,7 @@
     "category": "Peony",
     "description": "It bears a number of trumpet-shaped, white, fragrant, and outward-facing flowers. This species, along with most other true lilies, are highly toxic to cats.",
     "price": 13.00,
-    "image": "images/Peony-Chrysanthemum.jpg",
+    "image": "/images/Peony-Chrysanthemum.avif",
     "alt": "Lovely White Easter Lily's on display"
   },
     {
@@ -123,7 +124,7 @@
     "category": "Peony",
     "description": "It bears a number of trumpet-shaped, white, fragrant, and outward-facing flowers. This species, along with most other true lilies, are highly toxic to cats.",
     "price": 13.00,
-    "image": "images/Raspberry-Charm-Peony.jpg",
+    "image": "/images/Raspberry-Charm-Peony.avif",
     "alt": "Lovely White Easter Lily's on display"
   },
     {
@@ -132,7 +133,7 @@
     "category": "Orchid",
     "description": "It bears a number of trumpet-shaped, white, fragrant, and outward-facing flowers. This species, along with most other true lilies, are highly toxic to cats.",
     "price": 13.00,
-    "image": "images/Grass-Pink-Orchid.jpg",
+    "image": "/images/Grass-Pink-Orchid.avif",
     "alt": "Lovely White Easter Lily's on display"
   },
     {
@@ -141,7 +142,7 @@
     "category": "Orchid",
     "description": "It bears a number of trumpet-shaped, white, fragrant, and outward-facing flowers. This species, along with most other true lilies, are highly toxic to cats.",
     "price": 13.00,
-    "image": "images/Purple-Fringed-Orchid.jpg",
+    "image": "/images/Purple-Fringed-Orchid.avif",
     "alt": "Lovely White Easter Lily's on display"
   },
     {
@@ -150,34 +151,34 @@
     "category": "Dahlia",
     "description": "It bears a number of trumpet-shaped, white, fragrant, and outward-facing flowers. This species, along with most other true lilies, are highly toxic to cats.",
     "price": 13.00,
-    "image": "images/Orchette-Dahlia.jpg",
+    "image": "/images/Orchette-Dahlia.avif",
     "alt": "Lovely White Easter Lily's on display"
   },
     {
-    "id": "16",
+    "id": "18",
     "name": "Collarette Dahlia",
     "category": "Dahlia",
     "description": "It bears a number of trumpet-shaped, white, fragrant, and outward-facing flowers. This species, along with most other true lilies, are highly toxic to cats.",
     "price": 13.00,
-    "image": "images/Collarette-Dahlia.jpg",
+    "image": "/images/Collarette-Dahlia.avif",
     "alt": "Lovely White Easter Lily's on display"
   },
   {
-    "id": "16",
+    "id": "19",
     "name": "Chabaud Carnation",
     "category": "Carnation",
     "description": "This ancient French variety is distinguished by its double flowers, of a delicate flesh pink, with an intensely spicy and typical fragrance.",
     "price": 13.00,
-    "image": "images/Chabaud-Carnation.jpg",
+    "image": "/images/Chabaud-Carnation.avif",
     "alt": "Bright and Vibrant coloured Chabaud Carnations"
   },
   {
-    "id": "16",
+    "id": "20",
     "name": "Lizzy Carnation",
     "category": "Carnation",
     "description": "Standard Carnation Lizzy offers warm orange blooms on 70 cm stems, providing a strong colour presence for professional floral design",
     "price": 13.00,
-    "image": "images/Lizzy-Carnation.jpg",
+    "image": "/images/Lizzy-Carnation.avif",
     "alt": "Light coloured Lizzy Carnations"
   }
 ]

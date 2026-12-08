@@ -69,7 +69,7 @@ nav li.logo img {
 #homebanner {
     width: 100%;
     aspect-ratio: 16 / 5;
-    background-image: url("/images/banner.jpg");
+    background-image: url("/images/banner.avif");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -77,7 +77,7 @@ nav li.logo img {
 
 }
 .card {
-  margin: 1rem;
+  margin: 2.7rem;
   box-shadow: 2px 4px 25px rgba(0, 0, 0, .1);
   border-radius: 12px;
   overflow: hidden;
@@ -166,6 +166,7 @@ nav ul li.logo a:hover {
 
 .product-class{
     display: inline-block;
+    margin:1rem;
 }
 
 #cart-container{
@@ -191,4 +192,100 @@ nav ul li.logo a:hover {
   width: 250px;
   height: 250px;
   border-radius: 10px;
+}
+
+#SearchBar {
+    display:block;
+    width: 90%;
+    padding: 10px;
+    margin:auto;
+    margin-bottom: 1rem;
+    border: 1px solid #ccc;
+    border-radius:20px;
+    border-color: rgb(13, 34, 14);
+    box-shadow: 0px 4px 25px rgba(126, 185, 127, 0.222);
+}
+
+#Header-Centred{
+    text-align: center;
+}
+
+.product-card{
+    background:rgba(220, 233, 223, 0.664);
+    margin-top:45px;
+    margin-left:45px;
+    margin-right:45px;
+    border-radius: 20px;
+}
+
+.product-image{
+    margin-top: 20px;
+    margin-left:20px;
+    border-radius: 20px;
+}
+
+.product-text{
+    display: inline-block;
+    margin-left: 20px;
+}
+
+#product-header{
+    background:rgba(255, 255, 255, 0.815);
+    border-radius: 5px;
+    display:block;
+    color:#0b570f;
+    width:20%;
+    margin-left: 20px;
+}
+
+#product-content{
+    background:rgba(255, 255, 255, 0.815);
+    border-radius: 5px;
+    color:#0b570f;
+    width:100%;
+    font-size:20px;
+}
+
+#Filter-Buttons{
+  color: #ffffff;
+  margin: 2px;
+}
+
+.btn{
+    border: none;
+    outline: none;
+    padding: 12px 16px;
+    background-color: #ebf7e3;
+    cursor:pointer;
+}
+.btn:hover{
+    background-color: #ccdfb4;
+}
+
+.btn.active{
+    background-color: #9eb69e;
+    color: white;
+}
+
+#error-message{
+    text-align: center;
+    margin-top: 100px;
+    font-size: 30px;
+    background-color: rgba(192, 223, 192, 0.466);
+    width: 50%;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 20px;
+    padding: 50px;
+}
+
+.cart-button{
+    background-color: #80a081;
+    color: white;
+    padding: 10px 20px;
+    cursor: pointer;
+    border: none;
+}
+.cart-button:hover{
+    background-color: #98c49b;
 }
