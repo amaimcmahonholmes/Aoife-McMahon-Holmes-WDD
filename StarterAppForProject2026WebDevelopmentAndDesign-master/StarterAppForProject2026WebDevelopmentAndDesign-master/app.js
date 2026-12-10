@@ -62,7 +62,12 @@ app.get('/contact', (req, res) => {
     res.render('contact', { state, head});
     console.log('contact')
   });
-
+app.get('/aboutus', (req, res) => {
+    state={aboutus : true}
+    head={title:"About Us"}
+    res.render('aboutus', { state, head});
+    console.log('aboutus')
+  });
 
 // shop route - lists every product
 app.get('/shop', (req, res) => {
