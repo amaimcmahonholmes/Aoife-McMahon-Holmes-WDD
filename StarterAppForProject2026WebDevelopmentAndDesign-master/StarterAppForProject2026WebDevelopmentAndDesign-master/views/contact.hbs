@@ -1,7 +1,17 @@
 <main>
     <h1>Contact</h1>
-    <p>This is content on the contact page. 
-        This will be replaced with your own content when you create your contact page.
+    <div id="Contact-Page">
+        <fieldset>
+<legend><strong>Registration</strong></legend>
 
-        </p>
+<form action="https://api.staticforms.dev/submit" method="POST">
+  <input type="hidden" name="apiKey" value="sf_ee533d916ba20109ac1405a0">
+  <label for="email">Enter your email:</label>
+  <input type="email" id="email" name="email">
+  <label for="phone">Enter your phone number:</label>
+  <input type="tel" id="phone" name="phone" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" placeholder="123-456-7890">
+  <button type="submit">Send</button>
+</form>
+</fieldset>
+    </div>
 </main>
