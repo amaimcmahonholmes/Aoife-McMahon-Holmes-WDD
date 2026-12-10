@@ -117,7 +117,6 @@ app.get('/api/products', (req, res) => {
 
 
 
-
 // Start the server
 // this code will give an error if the port is already in use,
 //  for example if you have another terminal running the app

@@ -2,22 +2,22 @@
 <main>
   <h1>Shop</h1>
 
-  <div id="Filter-Buttons">
-    <button class="btn active" onclick="filterSelection('all')"> Show All </button>
-    <button class="btn" onclick="filterSelection('lavenders')">Lavenders</button>
-    <button class="btn" onclick="filterSelection('roses')">Roses</button>
-    <button class="btn" onclick="filterSelection('sunflowers')">Sunflowers</button>
-    <button class="btn" onclick="filterSelection('lilacs')">Lilacs</button>
-    <button class="btn" onclick="filterSelection('lilies')">Lilies</button>
-    <button class="btn" onclick="filterSelection('tulips')">Tulips</button>
-    <button class="btn" onclick="filterSelection('peonys')">Peonies</button>
-    <button class="btn" onclick="filterSelection('orchids')">Orchids</button>
-    <button class="btn" onclick="filterSelection('dahlias')">Dahlias</button>
-    <button class="btn" onclick="filterSelection('carnations')">Carnations</button>
+  <div id="myBtnContainer">
+    <button class="btn active"> Show All </button>
+    <button class="btn">Lavenders</button>
+    <button class="btn">Roses</button>
+    <button class="btn">Sunflowers</button>
+    <button class="btn">Lilacs</button>
+    <button class="btn">Lilies</button>
+    <button class="btn">Tulips</button>
+    <button class="btn">Peonys</button>
+    <button class="btn">Orchids</button>
+    <button class="btn">Dahlias</button>
+    <button class="btn">Carnations</button>
   </div>
 
   {{#each products}}
-    <article class="product-class">
+    <article class="product-class {{class}}">
       <h2>{{name}}</h2>
       <a href="/product/{{id}}">
         <img src="{{image}}" alt="{{alt}}" width="300" height="300">
