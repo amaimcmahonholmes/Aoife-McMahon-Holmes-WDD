@@ -19,7 +19,7 @@ function cartItemHTML(product, qty) {
     <li class="cart-item">
       <img src="${product.image}" alt="" width="200px" height="200px">
       <div class="cart-item-details">
-        <a href="/product/${product.id}">${product.name}</a>
+        <a class="product-detail-name" href="/product/${product.id}">${product.name}</a>
         <p class="price">${euro(product.price)} each</p>
       </div>
       <label for="qty-${product.id}">Quantity</label>
