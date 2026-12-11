@@ -1,0 +1,40 @@
+<main>
+    <div class="container">
+        <div class="row">
+            <div class="col-md">
+                <section id="Order">
+                    <h2>Your Order</h2>
+                    <div id="cart-items"></div>
+                </section>
+            </div>
+            <div class = "col-md">
+                <section id="checkout-delivery">
+                    <form action="/checkout" method="POST">
+                    <fieldset>
+                        <legend><strong>Checkout</strong></legend>
+                        <label for="check-fname">First Name:</label>
+                        <input type="text" id="check-fname" name="name" required><br>
+
+                        <label for="check-lname">Last Name:</label>
+                        <input type="text" id="check-lname" name="name" required><br>
+
+                        <label for="check-address1">Address 1:</label>
+                        <input type="text" id="check-address1" name="address" required><br>
+
+                        <label for="check-address2">Address 2:</label>
+                        <input type="text" id="check-address2" name="address"><br>
+
+                        <label for="check-eircode">Eircode:</label>
+                        <input type="text" id="check-eircode" name="address" required><br>
+
+                        <label for="check-city">City:</label>
+                        <input type="text" id="check-city" name="city" required><br>
+
+                        <label for="check-county">County:</label>
+                        <input type="text" id="check-county" name="county" required><br>
+                    </fieldset></form>
+                </section>
+            </div>
+        </div>
+    </div>
+</main>
