@@ -4,6 +4,7 @@
     --color-secondary: #0b570f;
     --font-main: 'Dosis', sans-serif;
     --color-text: #0b570f;
+    --space-xs: 0.5rem;
 }
 
 html,
@@ -25,7 +26,7 @@ nav ul {
     text-align: right;
     background: var(--color-primary);
     font-size: 20px;
-    margin:0px;
+    margin: var(--space-x)
 }
 
 nav li {
@@ -325,14 +326,14 @@ nav ul li.logo a:hover {
     background: linear-gradient(360deg, rgba(170, 235, 162, 1) 1%, rgba(144, 184, 132, 1) 100%);
     border-radius: 0.5rem;
     padding: 1rem;
-    margin:0.5rem;
+    margin: var(--space-x);
     font-size: 2rem;
     box-shadow: 2px 4px 25px rgba(126, 185, 127, 0.250);
 }
 #Login-Page{
     background: #568a51;
     background: linear-gradient(360deg, rgba(86, 138, 81, 1) 1%, rgba(111, 156, 103, 1) 100%);
-    margin:0.5rem;
+    margin:var(--space-x);
     border-radius: 0.5rem;
     padding: 1rem;
     box-shadow: 2px 4px 25px rgba(126, 185, 127, 0.250);
@@ -429,7 +430,7 @@ h1{
         right:0;
         width: 4rem;
         height:3.5rem;
-        margin:0;
+        margin: var(--space-x);
         opacity: 0;
         cursor: pointer;
     }

@@ -95,7 +95,7 @@
     "name": "Easter Lily",
     "category": "Lily",
     "description": "It bears a number of trumpet-shaped, white, fragrant, and outward-facing flowers. This species, along with most other true lilies, are highly toxic to cats.",
-    "price": 13.00,
+    "price": 10.00,
     "image": "/images/products/Easter-Lily.avif",
     "href": "product/10",
     "alt": "Lovely White Easter Lily's on display"
@@ -105,7 +105,7 @@
     "name": "Fringed Tulip",
     "category": "Tulip",
     "description": "Tulips with delicate, crystal-like fringes along the edge of each petal, giving the blooms a frilly, textured look. They flower in late spring and last well in a vase.",
-    "price": 13.00,
+    "price": 4.55,
     "image": "/images/products/Fringed-Tulip.avif",
     "href": "product/11",
     "alt": "Spikey petals of a Fringed Tulip"
@@ -115,7 +115,7 @@
     "name": "Single Early Tulip",
     "category": "Tulip",
     "description": "A classic cup-shaped tulip with a single row of petals. It flowers early in spring on sturdy stems, which makes it a reliable choice for borders, pots and cut flowers.",
-    "price": 13.00,
+    "price": 6.35,
     "image": "/images/products/Single-Early-Tulip.avif",
     "href": "product/12",
     "alt": "An average looking tulip with a light color"
@@ -125,7 +125,7 @@
     "name": "Peony Chrysanthemum",
     "category": "Peony",
     "description": "It combines the peony-like appearance of a rounded, full bloom with the longer vase life and autumn-season availability of chrysanthemums.",
-    "price": 13.00,
+    "price": 9.00,
     "image": "/images/products/Peony-Chrysanthemum.avif",
     "href": "product/13",
     "alt": "A peony with a butch of petals enveloping the middle"
@@ -135,7 +135,7 @@
     "name": "Raspberry Charm Peony",
     "category": "Peony",
     "description": "A golden centre flickers at the heart of each bloom, catching the morning sun like a flame behind silk. With no side buds and very high productivity, this hybrid delivers maximum colour per stem.",
-    "price": 13.00,
+    "price": 10.00,
     "image": "/images/products/Raspberry-Charm-Peony.avif",
     "href": "product/14",
     "alt": "A pinkish red peony in the outdoors"
@@ -145,7 +145,7 @@
     "name": "Grass Pink Orchid",
     "category": "Orchid",
     "description": "The Grass Pink, Calopogon tuberosa, is one of the showiest and most common of all our native orchids.  The bright pink blooms are 2 (4cm) across with multiple flowers (up to 10+) on each spike.",
-    "price": 13.00,
+    "price": 15.00,
     "image": "/images/products/Grass-Pink-Orchid.avif",
     "href": "product/15",
     "alt": "A Grass Pink Orchid that is the colour of magenta out in the wild"
@@ -155,7 +155,7 @@
     "name": "Purple Fringed Orchid",
     "category": "Orchid",
     "description": "A tall native orchid with spikes of fragrant, lilac-purple flowers whose lower petals are finely fringed. It flowers in summer and prefers damp meadows and woodland edges.",
-    "price": 13.00,
+    "price": 11.00,
     "image": "/images/products/Purple-Fringed-Orchid.avif",
     "href": "product/16",
     "alt": "The Purple Fringed Orchid called the Lesser Purple Orchid"
@@ -165,7 +165,7 @@
     "name": "Orchette-Dahlia",
     "category": "Dahlia",
     "description": "With their light, star-like flowers and soft airy feel, orchette dahlias add charm, movement, and a slightly whimsical beauty to the garden and the vase.",
-    "price": 13.00,
+    "price": 8.00,
     "image": "/images/products/Orchette-Dahlia.avif",
     "href": "product/17",
     "alt": "A sunset coloured Orchette Dahlia"
@@ -175,7 +175,7 @@
     "name": "Collarette Dahlia",
     "category": "Dahlia",
     "description": "Collarette dahlia varieties produce a flower with a very specific structure. Collarette dahlia blooms are flat with a small inner ring of flower petals around the center. Flowers may be solid or bicolor but are generally small.",
-    "price": 13.00,
+    "price": 7.00,
     "image": "/images/products/Collarette-Dahlia.avif",
     "href": "product/18",
     "alt": "Collarette Dahlia with spikey petals that are shaped like a star."
@@ -195,7 +195,7 @@
     "name": "Lizzy Carnation",
     "category": "Carnation",
     "description": "Standard Carnation Lizzy offers warm orange blooms on 70 cm stems, providing a strong colour presence for professional floral design",
-    "price": 13.00,
+    "price": 7.00,
     "image": "/images/products/Lizzy-Carnation.avif",
     "href": "product/20",
     "alt": "Light coloured Lizzy Carnations"
