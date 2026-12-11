@@ -339,7 +339,7 @@ button{
     opacity: .8;
 }
 input{
-    background-color: #85c592;
+    background-color: #c7fed2;
     color: rgb(0, 58, 0);
     border: none;
     border-radius: 2px;
@@ -373,7 +373,7 @@ footer{
 #aboutCarousel .carousel-control-next-icon {
     width: 2rem;
     height: 2rem;
-    background-color: rgb(44, 77, 42);
+    background-color: darkgreen;
     background-size: 50%;
 }
 
