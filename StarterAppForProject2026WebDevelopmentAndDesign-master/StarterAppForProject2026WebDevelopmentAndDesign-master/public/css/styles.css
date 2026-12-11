@@ -71,22 +71,19 @@ nav li.logo img {
 
 .banner {
     width: 100%;
-    aspect-ratio: 16 / 5;
-    background-image: url("/images/banner.avif");
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
+    display: block;
+    object-fit: cover;
+    aspect-ratio: 16/5;
     box-shadow: 2px 4px 25px rgba(126, 185, 127, 0.559);
 
 }
 .card {
-  margin: 2.7rem;
   box-shadow: 2px 4px 25px rgba(0, 0, 0, .1);
   border-radius: 12px;
   overflow: hidden;
   transition: all .2s linear;
-  display: inline-block;
   padding: 1rem;
+  max-width: 100%;
 }
 
 .card h2{
@@ -111,10 +108,21 @@ nav li.logo img {
     background: linear-gradient(360deg, rgba(255, 230, 232, 1) 0%, rgba(212, 142, 159, 1) 100%);
     padding: 1rem;
 }
+
+.card-grid{
+    display: flex;
+    flex-wrap:wrap;
+    justify-content: center;
+    gap: 1.5rem;
+    padding: 1rem;
+}
 .card img {
     display: block;
     width: 300px;
-    height: 300px;
+    max-width: 100%;
+    height: auto;
+    aspect-ratio: 1/1;
+    object-fit: cover;
     border-radius: 8px;
 }
 
