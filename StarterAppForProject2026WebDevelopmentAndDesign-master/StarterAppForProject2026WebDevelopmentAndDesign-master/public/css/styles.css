@@ -206,6 +206,7 @@ nav ul li.logo a:hover {
     text-decoration: none;
     color: #568a51;
     font-size:2rem;
+    align-items: right;
 }
 .cart-item img {
   width: 250px;
@@ -436,4 +437,15 @@ h1{
         outline: 3px solid #0b570f;
     }
     
+}
+
+#checkout-delivery{
+    background-color: rgb(147, 214, 151);
+    margin: 0.5rem;
+    display: block;
+    border-radius: 20px;
+    box-shadow: 2px 4px 25px rgba(126, 185, 127, 0.250);
+}
+.checkout-link{
+    color: #0b570f;
 }
