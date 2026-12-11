@@ -1,8 +1,12 @@
 <main>
   <h1>Registration and Login</h1>
 
+  {{#if message}}
+  <p role="status">{{message}}</p>
+  {{/if}}
+
   <div id="Contact-Page">
-    <form action="/contact" method="POST">
+    <form action="/register" method="POST">
       <fieldset>
         <legend><strong>Registration</strong></legend>
 
@@ -16,13 +20,13 @@
         <label for="login-password">Enter your password:</label>
         <input type="password" id="login-password" name="password" required><br>
 
-        <button type="submit">Send</button>
+        <button type="submit">Register</button>
       </fieldset>
     </form>
     
   </div>
     <div id="Login-Page">
-    <form action="/contact" method="POST">
+    <form action="/login" method="POST">
       <fieldset>
         <legend><strong>Login</strong></legend>
 
@@ -36,7 +40,8 @@
         <label for="login-password">Enter your password:</label>
         <input type="password" id="login-password" name="password" required><br>
 
-        <button type="submit">Send</button>
+        <button type="submit">Login</button>
       </fieldset>
     </form>
+    </div>
 </main>
