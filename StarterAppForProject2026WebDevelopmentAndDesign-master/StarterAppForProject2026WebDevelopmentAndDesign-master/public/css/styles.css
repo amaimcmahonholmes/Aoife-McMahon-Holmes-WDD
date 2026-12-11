@@ -1,14 +1,17 @@
 :root{
     --color-bg:#ffffff;
+    --color-primary: #eefff1;
+    --color-secondary: #0b570f;
     --font-main: 'Dosis', sans-serif;
+    --color-text: #0b570f;
 }
 
 html,
 body {
     width: 100%;
     padding: 0px;
-      font-family: var(--font-main);
-      background-color: var(--color-bg);
+    font-family: var(--font-main);
+    background-color: var(--color-bg);
 }
 nav{
     position: relative;
@@ -20,7 +23,7 @@ nav ul {
     list-style: none;
     text-decoration: none;
     text-align: right;
-    background: #eefff1;
+    background: var(--color-primary);
     font-size: 20px;
     margin:0px;
 }
@@ -39,7 +42,7 @@ nav a.active {
 nav ul li a {
     display: inline-block;
     padding: 20px;
-    color: #0b570f;
+    color: var(--color-secondary);
     text-decoration: none;
 }
 
@@ -50,7 +53,7 @@ nav ul li a:hover {
 }
 
 p {
-    color: rgb(11, 87, 15);
+    color: var(--color-text);
     text-decoration: none;
 
 }
@@ -209,7 +212,7 @@ nav ul li.logo a:hover {
 }
 .product-detail-name{
     text-decoration: none;
-    color: #568a51;
+    color: var(--color-text);
     font-size:2rem;
     align-items: right;
 }
@@ -237,7 +240,7 @@ nav ul li.logo a:hover {
     box-shadow: 0px 4px 25px rgba(126, 185, 127, 0.222);
 }
 
-#Header-Centred{
+.Header-Centred{
     text-align: center;
 }
 
@@ -264,7 +267,7 @@ nav ul li.logo a:hover {
     background:rgba(255, 255, 255, 0.815);
     border-radius: 5px;
     display:block;
-    color:#0b570f;
+    color:var(--color-text);
     width:20%;
     margin-left: 20px;
 }
@@ -272,14 +275,9 @@ nav ul li.logo a:hover {
 #product-content{
     background:rgba(255, 255, 255, 0.815);
     border-radius: 5px;
-    color:#0b570f;
+    color:var(--color-text);
     width:100%;
     font-size:20px;
-}
-
-#Filter-Buttons{
-  color: #ffffff;
-  margin: 2px;
 }
 
 .btn{
@@ -336,9 +334,7 @@ nav ul li.logo a:hover {
     background: linear-gradient(360deg, rgba(86, 138, 81, 1) 1%, rgba(111, 156, 103, 1) 100%);
     margin:0.5rem;
     border-radius: 0.5rem;
-    width:50rem;
     padding: 1rem;
-    height:50%;
     box-shadow: 2px 4px 25px rgba(126, 185, 127, 0.250);
     font-size: 2rem;
 }
@@ -357,7 +353,7 @@ button{
 }
 input{
     background-color: #c7fed2;
-    color: rgb(0, 58, 0);
+    color: var(--color-text);
     border: none;
     border-radius: 2px;
     width: 10rem;
