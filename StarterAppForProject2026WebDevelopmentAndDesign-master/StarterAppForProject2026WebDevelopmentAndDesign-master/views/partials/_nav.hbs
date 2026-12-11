@@ -1,11 +1,21 @@
 <nav>
-     <ul>
-          <li class="logo"><a href='/'><img src="/images/logo.avif" alt="Flora flower shop logo"></a></li>
-          <li><a class='{{#if state.shop}}active{{/if}}' href='/shop'>Shop</a></li>
-          <li><a class='{{#if state.aboutus}}active{{/if}}' href='/aboutus'>About Us</a></li>
-          <li><a class='{{#if state.contact}}active{{/if}}' href='/contact'>Contact</a></li>
-          {{!-- cart.js puts the number of items into data-cart-count --}}
-          <li><a class='{{#if state.cart}}active{{/if}}' href='/cart'>Basket (<span data-cart-count>0</span>)</a></li>
-          
+     <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle menu">
+     <label for="nav-toggle" class="hamburger" aria-hidden="true">☰</label>
+     <ul class="nav-links">
+          <li class="logo">
+               <a href='/'><img src="/images/logo.avif" alt="Flora flower shop logo"></a>
+          </li>
+          <li>
+               <a class='{{#if state.shop}}active{{/if}}' href='/shop'>Shop</a>
+          </li>
+          <li>
+               <a class='{{#if state.aboutus}}active{{/if}}' href='/aboutus'>About Us</a>
+          </li>
+          <li>
+               <a class='{{#if state.contact}}active{{/if}}' href='/contact'>Contact</a>
+          </li>
+          <li>
+               <a class='{{#if state.cart}}active{{/if}}' href='/cart'>Basket (<span data-cart-count>0</span>)</a>
+          </li>
      </ul>
 </nav>
